@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rima Baidya | Graphic Designer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Rima<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h2 class="greeting">Hello, I'm</h2>
+                <h1 class="name">Rima Baidya</h1>
+                <h3 class="title">Creative <span class="highlight">Graphic Designer</span></h3>
+                <p class="tagline">I create eye-catching designs that help brands stand out.</p>
+                <div class="hero-btns">
+                    <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Hire Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="graphic-shape"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </header>
+
+    <!-- 2. About Me -->
+    <section id="about" class="about section">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="image 2026.jpeg" alt="Profile Picture" class="profile-img">
+            </div>
+            <div class="about-content">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <p>Hello! I am a creative graphic designer passionate about visual storytelling. My focus is on creating attractive, professional, and memorable visual designs that resonate with your target audience.</p>
+                <p>With extensive experience using Canva, I specialize in crafting designs that perfectly match each client's unique brand identity. Whether it's a sleek logo, engaging social media graphics, or elegant business cards, I bring ideas to life with precision and creativity.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h4>50+</h4>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <h4>100%</h4>
+                        <p>Client Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services -->
+    <section id="services" class="services section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">My <span>Services</span></h2>
+                <p>What I offer to help your brand grow visually.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-gem"></i></div>
+                    <h3>Logo Design</h3>
+                    <p>I design memorable and meaningful logos that serve as the perfect face for your brand identity.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-hashtag"></i></div>
+                    <h3>Social Media Design</h3>
+                    <p>Engaging posts, stories, and banners tailored for platforms like Instagram, Facebook, and LinkedIn.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="icon"><i class="fas fa-id-card"></i></div>
+                    <h3>Business Card Design</h3>
+                    <p>Professional and sleek business cards that leave a lasting impression on your clients and partners.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Skills & Tools -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Skills & <span>Tools</span></h2>
+                <p>The expertise and tools I use to create magic.</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fas fa-bezier-curve"></i></div>
+                    <span>Graphic Design</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fab fa-dribbble"></i></div>
+                    <span>Logo Design</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fas fa-share-alt"></i></div>
+                    <span>Social Media Design</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fas fa-address-card"></i></div>
+                    <span>Business Card Design</span>
+                </div>
+                <div class="skill-item canva-skill">
+                    <div class="skill-icon"><strong>C</strong></div>
+                    <span>Canva Expert</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Portfolio -->
+    <section id="portfolio" class="portfolio section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">My <span>Portfolio</span></h2>
+                <p>A glimpse into some of my recent creative projects.</p>
+            </div>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="logos">Logos</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+                <button class="filter-btn" data-filter="business">Business Cards</button>
+            </div>
+
+            <div class="portfolio-gallery">
+                <!-- Item 1 -->
+                <div class="portfolio-item logos">
+                    <div class="portfolio-img">
+                        <span>Logo Project 1</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Modern Brand Logo</h4>
+                        <p>Logo Design</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="portfolio-item social">
+                    <div class="portfolio-img">
+                        <span>Social Post 1</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Instagram Campaign</h4>
+                        <p>Social Media</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="portfolio-item business">
+                    <div class="portfolio-img">
+                        <span>Card Design 1</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Corporate Identity</h4>
+                        <p>Business Cards</p>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="portfolio-item logos">
+                    <div class="portfolio-img">
+                        <span>Logo Project 2</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Minimalist Logo</h4>
+                        <p>Logo Design</p>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="portfolio-item social">
+                    <div class="portfolio-img">
+                        <span>Social Banner</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Facebook Covers</h4>
+                        <p>Social Media</p>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="portfolio-item business">
+                    <div class="portfolio-img">
+                        <span>Card Design 2</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>Creative Studio Card</h4>
+                        <p>Business Cards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Why Choose Me -->
+    <section id="why-me" class="why-me section">
+        <div class="container">
+            <div class="why-me-container">
+                <div class="why-content">
+                    <h2 class="section-title">Why <span>Choose Me?</span></h2>
+                    <p>I believe in delivering not just designs, but solutions that work for your brand.</p>
+                    <ul class="reasons-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Creative & Original Designs</h4>
+                                <p>Every project is crafted from scratch ensuring uniqueness.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Client-Focused Approach</h4>
+                                <p>Your vision combined with my expertise yields the best results.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Professional Visual Quality</h4>
+                                <p>Premium standard graphics ready for digital or print.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Attention to Detail</h4>
+                                <p>Pixel-perfect designs where every element serves a purpose.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="why-image">
+                    <div class="abstract-shape"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Call to Action -->
+    <section class="cta section">
+        <div class="container text-center">
+            <div class="cta-box">
+                <h2>Have a Design Project in Mind?</h2>
+                <p>Let’s create something amazing together.</p>
+                <a href="#contact" class="btn btn-primary cta-btn">Hire Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="contact section bg-darker">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Get in <span>Touch</span></h2>
+                <p>Ready to start your next project? Drop me a message.</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out through any of these platforms.</p>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>rima.baidya@example.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+1 234 567 8900</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Creative City, Design State</span>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Rima Baidya. All rights reserved. Designed with <i class="fas fa-heart"></i></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
